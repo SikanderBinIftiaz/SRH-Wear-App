@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SRHWear</string>
+    <string name="logo_letter">S</string>
+    <string name="brand_srh">SRH</string>
+    <string name="brand_wear">Wear</string>
+    <string name="tagline">PRINT YOUR IDEAS INTO REALITY</string>
+
+    <!-- Login -->
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Sign in to continue your custom printing journey</string>
+    <string name="hint_email_username">Email or username</string>
+    <string name="hint_password">Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="btn_login">Login</string>
+    <string name="btn_register">Register</string>
+    <string name="or_text">OR</string>
+
+    <!-- Register -->
+    <string name="register_title">Create Account</string>
+    <string name="register_subtitle">Join SRHWear and start printing your ideas</string>
+    <string name="hint_full_name">Full name</string>
+    <string name="hint_email">Email address</string>
+    <string name="hint_confirm_password">Confirm password</string>
+    <string name="btn_create_account">Create Account</string>
+    <string name="have_account">Already have an account?</string>
+    <string name="login_link">Login</string>
+
+    <!-- Forgot / Reset -->
+    <string name="forgot_title">Forgot Password</string>
+    <string name="forgot_subtitle">Enter your registered email and we will send you a recovery link.</string>
+    <string name="btn_send_link">Send Recovery Link</string>
+    <string name="reset_title">Reset Password</string>
+    <string name="reset_subtitle">Create a new password for your account.</string>
+    <string name="hint_new_password">New password</string>
+    <string name="btn_reset">Reset Password</string>
+    <string name="back_to_login">Back to Login</string>
+
+    <!-- Dashboard -->
+    <string name="welcome_back">Welcome back</string>
+    <string name="search_hint">Search t-shirts, mugs, caps…</string>
+    <string name="banner_tag">BULK DISCOUNT</string>
+    <string name="banner_title">Print Your Ideas Into Reality</string>
+    <string name="banner_button">Shop Now</string>
+    <string name="categories">Categories</string>
+    <string name="module_tshirts">T-Shirts</string>
+    <string name="module_hoodies">Hoodies</string>
+    <string name="module_mugs">Mugs</string>
+    <string name="module_caps">Caps</string>
+    <string name="module_stickers">Stickers</string>
+    <string name="module_custom_design">Custom Design</string>
+    <string name="module_cart">My Cart</string>
+    <string name="module_profile">Profile</string>
+
+    <!-- Profile -->
+    <string name="profile_title">My Profile</string>
+    <string name="label_name">Full name</string>
+    <string name="label_email">Email</string>
+    <string name="label_account_type">Account type</string>
+    <string name="value_account_type">Customer</string>
+    <string name="btn_logout">Logout</string>
+
+    <!-- Messages / errors -->
+    <string name="error_required">This field is required</string>
+    <string name="error_name">Enter your full name (at least 3 letters)</string>
+    <string name="error_email">Enter a valid email address</string>
+    <string name="error_password_short">Password must be at least 6 characters</string>
+    <string name="error_password_mismatch">Passwords do not match</string>
+    <string name="error_invalid_login">Invalid email/username or password</string>
+    <string name="error_no_account">No account found with this email</string>
+    <string name="error_email_taken">This email is already registered</string>
+    <string name="msg_register_success">Account created successfully. Please login.</string>
+    <string name="msg_link_sent">Recovery link sent (simulated). Create your new password.</string>
+    <string name="msg_reset_success">Password updated. Please login with your new password.</string>
+    <string name="msg_module_soon">%1$s module coming soon</string>
+    <string name="msg_logged_out">You have been logged out</string>
+
+    <!-- Assignment 3: tabs, drawer, menus -->
+    <string name="tab_home">Home</string>
+    <string name="tab_products">Products</string>
+    <string name="tab_favorites">Favorites</string>
+    <string name="tab_cart">Cart</string>
+    <string name="nav_open">Open navigation drawer</string>
+    <string name="nav_close">Close navigation drawer</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_products">Products</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_cart">My Cart</string>
+    <string name="nav_profile">My Profile</string>
+    <string name="nav_about">About SRHWear</string>
+    <string name="nav_logout">Logout</string>
+
+    <string name="action_search">Search</string>
+    <string name="action_sort">Sort by</string>
+    <string name="sort_default">Default order</string>
+    <string name="sort_price_low">Price: low to high</string>
+    <string name="sort_price_high">Price: high to low</string>
+    <string name="sort_name">Name: A to Z</string>
+    <string name="action_clear_filter">Show all categories</string>
+    <string name="action_reset">Reset sample data</string>
+    <string name="action_logout">Logout</string>
+
+    <string name="menu_edit">Edit</string>
+    <string name="menu_delete">Delete</string>
+    <string name="menu_add_to_cart">Add to cart</string>
+    <string name="menu_add_favorite">Add to favorites</string>
+    <string name="menu_remove_favorite">Remove from favorites</string>
+    <string name="menu_view_details">View details</string>
+    <string name="menu_remove_from_cart">Remove from cart</string>
+    <string name="more_options">More options</string>
+    <string name="favorite">Favorite</string>
+
+    <string name="edit_product">Edit product</string>
+    <string name="hint_product_name">Product name</string>
+    <string name="hint_price">Price (Rs.)</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="delete">Delete</string>
+    <string name="delete_title">Delete product?</string>
+    <string name="delete_message">%1$s will be removed from the catalog.</string>
+    <string name="details_message">Category: %1$s\nPrice: %2$s</string>
+    <string name="error_price">Enter a valid price</string>
+
+    <string name="filter_label">Category: %1$s  (tap to clear)</string>
+    <string name="empty_products">No products found</string>
+    <string name="empty_favorites">No favorites yet. Tap the heart on a product.</string>
+    <string name="empty_cart">Your cart is empty</string>
+    <string name="cart_total">Total: %1$s</string>
+    <string name="btn_checkout">Checkout</string>
+
+    <string name="msg_checkout">Order placed (simulated). Thank you!</string>
+    <string name="msg_added_cart">%1$s added to cart</string>
+    <string name="msg_removed_cart">%1$s removed from cart</string>
+    <string name="msg_favorite_added">%1$s added to favorites</string>
+    <string name="msg_favorite_removed">%1$s removed from favorites</string>
+    <string name="msg_deleted">%1$s deleted</string>
+    <string name="msg_updated">Product updated</string>
+    <string name="msg_data_reset">Sample data restored</string>
+
+    <string name="about_title">About SRHWear</string>
+    <string name="about_message">SRHWear v1.0\nCustom printing made easy.\n\nData source: local SQLite database.</string>
+    <string name="logout_title">Logout?</string>
+    <string name="logout_message">Do you really want to log out?</string>
+</resources>
