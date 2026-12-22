@@ -1,4 +1,4 @@
-package com.example.srhwears;
+package com.example.srhwear;
 
 import android.content.ContentValues;
 import android.content.Context;
@@ -175,6 +175,47 @@ public class DatabaseHelper extends SQLiteOpenHelper {
         ContentValues cv = new ContentValues();
         cv.put(COL_IN_CART, 0);
         getWritableDatabase().update(TABLE, cv, null, null);
+    }
+
+    /**
+     * Cloud sync: merges products downloaded from the web service into SQLite.
+     * Existing products (matched by name) get the new category/price and keep their
+     * favorite / cart flags; unknown products are inserted. Returns how many were processed.
+     */
+    public int syncProducts(List<RemoteApi.RemoteProduct> remote) {
+        SQLiteDatabase db = getWritableDatabase();
+        int processed = 0;
+        db.beginTransaction();
+        try {
+            for (RemoteApi.RemoteProduct rp : remote) {
+                int existingId = -1;
+                try (Cursor c = db.query(TABLE, new String[]{COL_ID},
+                        COL_NAME + " = ? COLLATE NOCASE", new String[]{rp.name},
+                        null, null, null)) {
+                    if (c.moveToFirst()) {
+                        existingId = c.getInt(0);
+                    }
+                }
+
+                ContentValues cv = new ContentValues();
+                cv.put(COL_CATEGORY, rp.category);
+                cv.put(COL_PRICE, rp.price);
+
+                if (existingId >= 0) {
+                    db.update(TABLE, cv, COL_ID + " = ?", new String[]{String.valueOf(existingId)});
+                } else {
+                    cv.put(COL_NAME, rp.name);
+                    cv.put(COL_FAVORITE, 0);
+                    cv.put(COL_IN_CART, 0);
+                    db.insert(TABLE, null, cv);
+                }
+                processed++;
+            }
+            db.setTransactionSuccessful();
+        } finally {
+            db.endTransaction();
+        }
+        return processed;
     }
 
     public void resetData() {

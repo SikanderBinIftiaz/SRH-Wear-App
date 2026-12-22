@@ -1,7 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
+    <!-- Web service, browser, map, cloud sync -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Notifications on Android 13+ -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <!-- Camera is optional (used by the AI text scanner) -->
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
     <application
+        android:name=".SRHApp"
         android:allowBackup="true"
         android:icon="@mipmap/ic_launcher"
         android:label="@string/app_name"
@@ -24,5 +35,19 @@
         <activity android:name=".ResetPasswordActivity" android:exported="false" />
         <activity android:name=".DashboardActivity" android:exported="false" />
         <activity android:name=".ProfileActivity" android:exported="false" />
+
+        <!-- Step 4 screens -->
+        <!-- STAGE 5: remove this comment when BrowserActivity exists
+        <activity android:name=".BrowserActivity" android:exported="false" />
+        -->
+        <!-- STAGE 6: remove this comment when StoreLocationActivity exists
+        <activity android:name=".StoreLocationActivity" android:exported="false" />
+        -->
+        <!-- STAGE 7: remove this comment when TextScanActivity exists
+        <activity android:name=".TextScanActivity" android:exported="false" />
+        -->
+        <!-- STAGE 4: remove this comment when SettingsActivity exists
+        <activity android:name=".SettingsActivity" android:exported="false" />
+        -->
     </application>
 </manifest>

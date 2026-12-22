@@ -142,4 +142,63 @@
     <string name="about_message">SRHWear v1.0\nCustom printing made easy.\n\nData source: local SQLite database.</string>
     <string name="logout_title">Logout?</string>
     <string name="logout_message">Do you really want to log out?</string>
+
+    <!-- Step 4: web service, browser, map, notifications, AI -->
+    <string name="nav_tools">Tools</string>
+    <string name="nav_browser">Web Browser</string>
+    <string name="nav_website">SRHWear Website</string>
+    <string name="nav_map">Store Location</string>
+    <string name="nav_scan">Text Scanner (AI)</string>
+    <string name="nav_settings">Settings</string>
+    <string name="action_sync">Sync now</string>
+
+    <string name="msg_syncing">Syncing with the cloud…</string>
+    <string name="msg_sync_done">Synced %1$d products from the cloud</string>
+    <string name="msg_sync_failed">You are offline. Showing saved data.</string>
+    <string name="msg_orders_pushed">%1$d saved order(s) uploaded</string>
+
+    <string name="notif_channel_name">Order updates</string>
+    <string name="notif_channel_desc">Updates about your SRHWear orders and syncs</string>
+    <string name="notif_order_title">Order confirmed</string>
+    <string name="notif_order_text">Your order #%1$d (Rs. %2$s) has been received and sent to the server.</string>
+    <string name="notif_order_offline_title">Order saved offline</string>
+    <string name="notif_order_offline_text">No internet. Your order is saved and will upload on the next sync.</string>
+
+    <!-- Browser -->
+    <string name="browser_title">Browser</string>
+    <string name="browser_url_hint">Search or type a web address</string>
+    <string name="browser_back">Back</string>
+    <string name="browser_forward">Forward</string>
+    <string name="browser_reload">Reload</string>
+    <string name="browser_home">Home</string>
+    <string name="browser_local_page">SRHWear website (local page)</string>
+
+    <!-- Map -->
+    <string name="map_title">Store Location</string>
+    <string name="store_name">SRH Wear Store</string>
+    <string name="store_address">Lahore, Punjab, Pakistan</string>
+    <string name="btn_open_maps">Open in Maps</string>
+    <string name="btn_directions">Directions</string>
+    <string name="msg_no_maps_app">No maps app found on this device</string>
+
+    <!-- AI text scanner -->
+    <string name="scan_title">Text Scanner (AI)</string>
+    <string name="scan_subtitle">Pick or capture an image and ML Kit will read the text on it. Useful for copying text from a design.</string>
+    <string name="btn_gallery">Gallery</string>
+    <string name="btn_camera">Camera</string>
+    <string name="btn_copy_text">Copy text</string>
+    <string name="scan_result_hint">Recognised text will appear here</string>
+    <string name="scan_no_text">No text found in this image</string>
+    <string name="scan_failed">Could not read the image</string>
+    <string name="msg_text_copied">Text copied</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="setting_dark_mode">Dark mode</string>
+    <string name="setting_order_notifications">Order notifications</string>
+    <string name="setting_sync_title">Cloud sync</string>
+    <string name="setting_last_sync">Last sync: %1$s</string>
+    <string name="setting_never_synced">Last sync: never</string>
+    <string name="setting_pending_orders">Orders waiting to upload: %1$d</string>
+    <string name="btn_sync_now">Sync now</string>
 </resources>

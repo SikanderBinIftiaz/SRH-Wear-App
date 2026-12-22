@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "products": [
+    { "name": "Premium Custom T-Shirt", "category": "T-Shirts", "price": 899 },
+    { "name": "Graphic Print T-Shirt", "category": "T-Shirts", "price": 749 },
+    { "name": "Oversized Custom T-Shirt", "category": "T-Shirts", "price": 999 },
+    { "name": "Custom Graphic Hoodie", "category": "Hoodies", "price": 1999 },
+    { "name": "Zip-Up Custom Hoodie", "category": "Hoodies", "price": 2299 },
+    { "name": "Custom Print Mug 11oz", "category": "Mugs", "price": 499 },
+    { "name": "Magic Color-Change Mug", "category": "Mugs", "price": 649 },
+    { "name": "Premium Ceramic Mug", "category": "Mugs", "price": 549 },
+    { "name": "Snapback Custom Cap", "category": "Caps", "price": 749 },
+    { "name": "Trucker Custom Cap", "category": "Caps", "price": 599 },
+    { "name": "Die-Cut Sticker Pack", "category": "Stickers", "price": 299 },
+    { "name": "Vinyl Logo Stickers", "category": "Stickers", "price": 349 },
+    { "name": "Logo Design Service", "category": "Custom Design", "price": 1499 },
+    { "name": "Business Card Design", "category": "Custom Design", "price": 799 },
+    { "name": "Winter Edition Hoodie", "category": "Hoodies", "price": 2499 },
+    { "name": "Embroidered Custom Cap", "category": "Caps", "price": 849 },
+    { "name": "Holographic Sticker Sheet", "category": "Stickers", "price": 399 },
+    { "name": "Travel Mug with Lid", "category": "Mugs", "price": 799 }
+  ]
+}

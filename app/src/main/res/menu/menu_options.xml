@@ -10,6 +10,12 @@
         app:showAsAction="ifRoom|collapseActionView" />
 
     <item
+        android:id="@+id/action_sync"
+        android:icon="@drawable/ic_sync_action"
+        android:title="@string/action_sync"
+        app:showAsAction="ifRoom" />
+
+    <item
         android:id="@+id/action_sort"
         android:title="@string/action_sort"
         app:showAsAction="never">

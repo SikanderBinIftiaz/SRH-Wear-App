@@ -22,12 +22,37 @@
             android:title="@string/nav_cart" />
     </group>
 
+    <item android:title="@string/nav_tools">
+        <menu>
+            <item
+                android:id="@+id/nav_browser"
+                android:icon="@drawable/ic_web"
+                android:title="@string/nav_browser" />
+            <item
+                android:id="@+id/nav_website"
+                android:icon="@drawable/ic_store"
+                android:title="@string/nav_website" />
+            <item
+                android:id="@+id/nav_map"
+                android:icon="@drawable/ic_map"
+                android:title="@string/nav_map" />
+            <item
+                android:id="@+id/nav_scan"
+                android:icon="@drawable/ic_scan"
+                android:title="@string/nav_scan" />
+        </menu>
+    </item>
+
     <item android:title="@string/nav_profile">
         <menu>
             <item
                 android:id="@+id/nav_profile"
                 android:icon="@drawable/ic_person"
                 android:title="@string/nav_profile" />
+            <item
+                android:id="@+id/nav_settings"
+                android:icon="@drawable/ic_settings"
+                android:title="@string/nav_settings" />
             <item
                 android:id="@+id/nav_about"
                 android:icon="@drawable/ic_info"
